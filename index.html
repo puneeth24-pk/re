@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Googlerestaurent</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:#f5f3ff;
+            margin: 20px;
+        }
+        h1{
+            color:rgb(179, 27, 27)
+        }
+        h2{
+            color:brown;
+        }
+        hr{
+            border: 1px solid#ccc;
+
+        }
+        table,th,td{
+            border:1px solid#070707;
+
+        }
+        th{
+            background-color: darkred;
+        }
+        td{
+            padding: 10px;
+            text-align: center;
+        }
+        form{
+            width:50%;
+            background-color: #58659e;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0010px rgba(red, green, blue, alpha);
+            margin-top: 30px;
+
+            
+        }
+        input,select,textarea,button{
+            width: 100%;
+            padding: 8px;
+            margin: 8px;
+        }
+        button{
+            background-color: darkred;
+            color:white;
+            border: none;
+            cursor:pointer;
+        }
+        button:hover{
+            background-color: brown;
+        }
+        footer{
+            text-align:center;
+            margin-top: 30px;
+            color:#555
+        }
+    </style>
+</head>
+<body>
+    
+    <h1 align ="center">Google restaurent</h1>
+    <h2 align ="center"><p><b>Njoy your food</b></p></h2>
+    <h2>menu</h2>
+    <ul>
+        <li>appetizers</li>
+        <li>Main Course 
+
+            <ul>
+                <li> Vegetarian</li>
+                <li> non Vegetarian</li>
+                <li> vegan</li>
+                
+            </ul>
+        </li>
+    </ul>
+    <hr>
+    <h2>Menu Card</h2>
+    <br>
+    <table>
+        <tr>
+            <th>s.no</th>
+            <th>Food items</th>
+            <th>Price($)</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Dosa</td>
+            <td>70$</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Idly and vada</td>
+            <td>100$</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Chicken Biryani</td>
+            <td>230$</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Chicken 65</td>
+            <td>200&</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Biryani+combo(pack)</td>
+            <td>300$</td>
+        </tr>
+    </table>
+    <br><br>
+    <h2>How to Make reservation</h2>
+    <ol>
+        <li>Vsit our reservation page</li>
+        <li>Select date and time</li>
+        <li>Choose no of guest</li>
+        <li> get the confrimation</li>
+    </ol>
+    <br><br>
+    <H2>Table reservation</H2>
+    <form>
+    <label>Name </label><br><br>
+    <input type = "text",required,placeholder="entre the name"><br>
+    <label>Phone Number</label><br><br>
+    <input type = "tel",required,placeholder="entre the number"><br>
+    <label>Date </label><br><br>
+    <input type = "date",required,placeholder="entre the date">
+    <label>time</label><br><br>
+    <input type = "time",required,placeholder="entre the time"><br><br>
+    <label>Entre the no of guest</label><br><br>
+    <select>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+    </select>
+    <button type = "submit">Book Table</button>
+
+</form>
+<h2>Special item</h2>
+<img src="biryani.jpg"width="300",height="200"alt="Rayalaseema Biryani"><br><br>
+<label>Customer FeedBack</label>
+<select>
+    <option>1star</option>
+        <option>2star</option>
+        <option>3star</option>
+        <option>4star</option>
+        <option>5star</option>
+</select><br>
+<lable>Comments</lable><br><br>
+    <textarea rows="4"></textarea>
+    
+
+</body>
+<br>
+<hr>
+<footer align="center">
+    <h2 center = "align"> Follow us </h2>
+    <a href = "https://www.instagram.com/?hl=en",align="center",target = "_blank">Instagram</a><br>
+    <a href="https://www.swiggy.com/restaurants",align="center",target="_blank",>Our link</a>
+    
+    </footer>
+</html>
